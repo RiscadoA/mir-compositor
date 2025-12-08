@@ -25,6 +25,10 @@
             # = libs =
             mir
             libxkbcommon
+            libGL
+            glm
+            boost
+            libgbm
 
             # = debug =
             gdb
